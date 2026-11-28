@@ -7,7 +7,7 @@ on:
     paths:
       - "VERSION"
   workflow_run:
-    workflows: ["Update upstream"]
+    workflows: ["Check upstream"]
     types:
       - completed
 
