@@ -33,7 +33,6 @@ func TestAuthHandler(t *testing.T) {
 	if status != expectedStatus {
 		t.Fatalf("Unexpected status in response: %s", status)
 	}
-
 	if authPort != expectedAuthPort {
 		t.Errorf("Unexpected auth port in response: %s", authPort)
 	}

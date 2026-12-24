@@ -15,7 +15,7 @@ apt install -y wget binutils xz-utils
 # Repack deb (remove unnecessary dependencies)
 mkdir deb
 cd deb
-wget -q "https://proton.me/download/bridge/${DEB_FILE}"
+wget -q "https://github.com/ProtonMail/proton-bridge/releases/download/v${VERSION%-*}/${DEB_FILE}"
 ar x -v "${DEB_FILE}"
 mkdir control
 tar zxvf control.tar.gz -C control
