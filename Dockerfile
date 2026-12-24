@@ -1,4 +1,4 @@
-FROM golang:1.26-trixie AS binary
+FROM golang:1.27-trixie AS binary
 
 WORKDIR /usr/src/app
 
